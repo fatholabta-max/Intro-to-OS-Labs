@@ -1,0 +1,13 @@
+Hostname: DESKTOP-J45PLTQ | Date: 2026-12-03 20:35:28
+Disk used (/): 1%
+Memory used: 458 MB of 3858 MB
+Processes: 29
+Top 3 CPU processes:
+    PID    PPID CMD                         %CPU
+      1       0 /sbin/init                   0.2
+    110       1 /usr/lib/systemd/systemd-ud  0.0
+    164       1 /usr/bin/python3 /usr/bin/n  0.0
+Service cron: active
+Requests: 24
+Top IP: 10.0.0.9 (7)
+Errors: 13
